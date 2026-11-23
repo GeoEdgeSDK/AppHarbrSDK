@@ -17,8 +17,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: "AppHarbrSDK",
-            url: "https://geoedge-rum.s3.us-east-1.amazonaws.com/sdk/released_versions/ios-deployment/AH-SDK-iOS-1.38.3.zip",
-            checksum: "f8c7d3d3311319fcb56478843617183c8811db61112b3ca7c9027dc6bdc804ce"
+            url: "https://geoedge-rum.s3.us-east-1.amazonaws.com/sdk/released_versions/ios-deployment/AH-SDK-iOS-1.39.0.zip",
+            checksum: "ea7bf25d27531521d1e111ac7d131997d7f7cd744e6c8786b34355167a55af42"
         ),
     ]
 )
